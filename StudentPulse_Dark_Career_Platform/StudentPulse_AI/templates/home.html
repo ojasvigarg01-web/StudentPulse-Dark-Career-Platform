@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}StudentPulse · Learn, Practice, Grow{% endblock %}
+{% block content %}
+<div class="landing-page">
+  <nav class="landing-nav">
+    <a class="landing-brand" href="{{ url_for('index') }}"><span class="landing-logo">S</span> student<span>pulse</span></a>
+    <div class="landing-nav-links"><a href="#features">Features</a><a href="#how">How it works</a><a class="landing-login" href="{{ url_for('login') }}">Log in</a><a class="landing-signup" href="{{ url_for('register') }}">Get started <b>→</b></a></div>
+  </nav>
+  <section class="landing-hero">
+    <div class="landing-copy">
+      <div class="landing-kicker"><span></span> YOUR PERSONAL LEARNING COMPANION</div>
+      <h1>Learn smarter.<br><span>Grow faster.</span></h1>
+      <p class="landing-lead">One place to build career-ready skills, practice with fresh questions, get learning support and track your progress.</p>
+      <div class="landing-cta"><a class="landing-primary" href="{{ url_for('register') }}">Start learning free <b>→</b></a><a class="landing-secondary" href="#features">Explore features <span>↓</span></a></div>
+      <div class="landing-proof"><div class="proof-avatars"><i>M</i><i>S</i><i>A</i></div><span>Make every study session count.</span></div>
+    </div>
+    <div class="landing-visual">
+      <div class="visual-glow"></div>
+      <div class="visual-card main-visual-card">
+        <div class="visual-card-top"><div><small>YOUR LEARNING SPACE</small><h3>Keep moving forward</h3></div><span class="visual-spark">✦</span></div>
+        <div class="visual-progress-label"><span>Weekly progress</span><b> your pace</b></div>
+        <div class="visual-progress"><span></span></div>
+        <div class="visual-mini-grid"><div><span class="mini-icon purple-mini">✧</span><b>Build skills</b><small>Learn topic by topic</small></div><div><span class="mini-icon green-mini">◎</span><b>Practice</b><small>Test what you know</small></div></div>
+        <div class="visual-bottom"><span class="visual-check">✓</span><span><b>One step at a time</b><small>Your progress, all in one place</small></span></div>
+      </div>
+      <div class="float-chip chip-ai"><span>✦</span><div><b>AI Study Tutor</b><small>Get help when you need it</small></div></div>
+      <div class="float-chip chip-quiz"><span>↗</span><div><b>Fresh practice</b><small>New questions each attempt</small></div></div>
+    </div>
+  </section>
+  <section class="landing-trust"><span>MADE FOR YOUR LEARNING JOURNEY</span><div><b>DATA ANALYST</b><b>PYTHON</b><b>JAVA</b><b>WEB DEVELOPMENT</b><b>SOFTWARE TESTING</b></div></section>
+  <section class="landing-features" id="features">
+    <div class="section-intro"><span class="landing-kicker">EVERYTHING IN ONE PLACE</span><h2>Your goals. Your tools.<br><span>One learning space.</span></h2><p>Build a steady learning routine with simple tools designed to help you move ahead.</p></div>
+    <div class="feature-grid">
+      <article class="feature-card feature-purple"><div class="feature-icon">◈</div><h3>Skill Analysis</h3><p>Take a career-based assessment and see your topic-wise strengths and learning gaps.</p><a href="{{ url_for('register') }}">Explore skills <b>↗</b></a></article>
+      <article class="feature-card"><div class="feature-icon feature-green">◎</div><h3>Practice Zone</h3><p>Practise across eight career paths with shuffled questions and answer explanations.</p><a href="{{ url_for('register') }}">Start practising <b>↗</b></a></article>
+      <article class="feature-card"><div class="feature-icon feature-orange">✧</div><h3>AI Study Tutor</h3><p>Ask questions and get student-friendly explanations to support your learning.</p><a href="{{ url_for('register') }}">Meet your tutor <b>↗</b></a></article>
+      <article class="feature-card"><div class="feature-icon feature-blue">▤</div><h3>Study Library</h3><p>Study 66 guided lessons with concept notes, examples and activities across eight career paths.</p><a href="{{ url_for('register') }}">Browse resources <b>↗</b></a></article>
+      <article class="feature-card"><div class="feature-icon feature-pink">▥</div><h3>Progress Reports</h3><p>Track assessment scores, weak topics and lesson completion over time.</p><a href="{{ url_for('register') }}">Track progress <b>↗</b></a></article>
+    </div>
+  </section>
+  <section class="landing-how" id="how"><div><span class="landing-kicker">A SIMPLE WAY TO START</span><h2>Small steps make<br><span>real progress.</span></h2></div><div class="how-steps"><div><b>01</b><span><strong>Create your account</strong><small>Set up your personal learning space.</small></span></div><div><b>02</b><span><strong>Choose what to learn</strong><small>Choose a career path and get a step-by-step learning roadmap.</small></span></div><div><b>03</b><span><strong>Practice and improve</strong><small>Take skill checks, study weak areas and practise again.</small></span></div></div></section>
+  <section class="landing-bottom"><div><span class="landing-kicker">YOUR NEXT STEP STARTS HERE</span><h2>Ready to make progress?</h2><p>Create your free account and make your learning journey more organised.</p></div><a href="{{ url_for('register') }}">Create your account <b>→</b></a></section>
+  <footer class="landing-footer"><a class="landing-brand" href="{{ url_for('index') }}"><span class="landing-logo">S</span> student<span>pulse</span></a><span>Learn · Practice · Grow</span><span>© 2026 StudentPulse</span></footer>
+</div>
+{% endblock %}
